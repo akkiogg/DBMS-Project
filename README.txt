@@ -24,3 +24,15 @@ The results folder contains the figures used in the report. The repeat
 customer query displays the first 25 buyers. The CSV includes all 10,002.
 
 The data folder gives the source, licence and sampling method.
+
+Extra backend scripts
+
+After the steps above, run these in order. They can be run again safely.
+
+  06_insights.sql     Part-month-adjusted trend, RFM, cohorts, return reasons.
+  07_procedures.sql   sp_sales_report for a date range and category.
+  08_data_rules.sql   Triggers that refuse invalid refunds.
+  09_tests.sql        Tests for the above. Every failure count should be zero.
+  10_merchandising.sql  ABC product classes and categories bought together.
+
+A web version of the dashboard is in the app folder. See app/README.md.
