@@ -1,0 +1,5 @@
+status,order_count,item_lines,refunded_lines,refunds
+cancelled,2135,8666,800,81522.54
+delivered,50686,202341,18611,1980688.27
+returned,485,596,596,57884.36
+shipped,417,1734,157,18784.17

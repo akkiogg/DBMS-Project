@@ -1,0 +1,6 @@
+check_name,failures
+missing or inconsistent order lines,0
+missing or inconsistent payment amounts,0
+bad refund dates or amounts,0
+incorrect eligible order count,0
+"order, category or customer totals differ",0

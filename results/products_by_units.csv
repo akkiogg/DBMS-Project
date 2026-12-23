@@ -1,0 +1,11 @@
+product_id,category_name,subcategory,brand,units,returned_units,gross_sales,refunds,net_revenue,return_pct
+SKU012446,Home,Lighting,Brand_S,45,7,2575.35,400.61,2174.74,15.56
+SKU007325,Apparel,Accessories,Brand_D,44,9,618.64,126.54,492.10,20.45
+SKU004028,Electronics,Audio,Brand_S,40,4,3141.20,314.12,2827.08,10.00
+SKU005421,Apparel,Shirts,Brand_K,40,16,320.80,128.32,192.48,40.00
+SKU047160,Apparel,Pants,Brand_E,39,4,566.28,58.08,508.20,10.26
+SKU047035,Sports,Team Sports,Brand_A,37,6,965.33,156.54,808.79,16.22
+SKU048027,Apparel,Shirts,Brand_J,37,5,4755.24,642.60,4112.64,13.51
+SKU048924,Electronics,Cables,Brand_P,37,0,5082.32,0.00,5082.32,0.00
+SKU049473,Apparel,Accessories,Brand_G,37,4,654.53,70.76,583.77,10.81
+SKU012076,Apparel,Pants,Brand_T,36,5,726.12,100.85,625.27,13.89

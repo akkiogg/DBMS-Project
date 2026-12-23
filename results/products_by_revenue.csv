@@ -1,0 +1,11 @@
+product_id,category_name,subcategory,brand,units,returned_units,gross_sales,refunds,net_revenue,return_pct
+SKU005924,Electronics,Audio,Brand_F,18,0,12325.68,0.00,12325.68,0.00
+SKU005749,Electronics,Wearables,Brand_K,25,0,12236.50,0.00,12236.50,0.00
+SKU009527,Electronics,Wearables,Brand_H,16,4,15211.84,3802.96,11408.88,25.00
+SKU007671,Sports,Fitness,Brand_O,24,0,10800.96,0.00,10800.96,0.00
+SKU003784,Electronics,Laptops,Brand_I,13,0,10237.63,0.00,10237.63,0.00
+SKU036431,Electronics,Phones,Brand_I,25,0,9999.00,0.00,9999.00,0.00
+SKU016346,Electronics,Phones,Brand_G,13,2,11811.41,1817.14,9994.27,15.38
+SKU048601,Electronics,Phones,Brand_K,16,0,9741.28,0.00,9741.28,0.00
+SKU031528,Electronics,Cables,Brand_I,18,0,9617.04,0.00,9617.04,0.00
+SKU022042,Electronics,Laptops,Brand_B,26,0,9584.64,0.00,9584.64,0.00
